@@ -62,6 +62,8 @@ Indeed folding positive and negative fermionic frequencies adds their contributi
 
 ## The comparison theorem
 
+A related comparison in [Moussa and Cohen, Eqs. 8–16](https://arxiv.org/pdf/cond-mat/0607832) considers an Einstein maximum for a single second moment and uses band traces in an anisotropic estimate. The one-line limit below has that scalar precedent. Here the optimization retains separate hydrogen and low-frequency constraints. The anisotropic comparison uses every nonzero frequency transfer and reciprocity. It does not require the band coupling matrix at a fixed phonon energy to be positive semidefinite. The positive definiteness used in Step 1 is in frequency indices for each *individual* patch pair.
+
 **Step 1. Reduce to individual patch spectra.** For every fixed energy, the sequence $(1+c^2k^2)^{-1}$, $c=2\pi k_BT/E$, is positive definite on the integers. It is the Fourier transform of $e^{-|u|/c}/(2c)$ at integer frequencies. Extend a vector evenly across index $-1/2$. Half the full Toeplitz quadratic form is the folded form $P$, proving $P(s_{ab})\succeq0$ by integration. Therefore
 $$
 2\langle x_a,P(s_{ab})x_b\rangle
