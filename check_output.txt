@@ -1,0 +1,17 @@
+limits 4 2.15 130 window 421 423 margins 0.000747 0.00091
+limits 4.20 2.15 130 window 429 430 margins 0.000635 0.000144
+limits 4 1.58 154 window 435 436 margins 0.000441 0.000327
+limits 4 2.08 163 window 490 492 margins 0.000725 0.000664
+limits 3.35 1.60 154 window 409 411 margins 0.00085 0.000981
+limits 4 1.60 154 window 436 438 margins 0.000791 0.000766
+limits 5.37 2.15 130 window 472 473 margins 0.000485 0.000115
+limits 4 2.15 152.6 window 472 473 margins 0.000558 0.00016
+limits 4 1.60 174.7 window 472 473 margins 0.000602 9.28e-05
+limits 3.35 1.60 188.8 window 470 473 margins 0.00202 0.000317
+total 3.35 second moment 62200 excluded at 473 K, margin 7.02e-05
+total 4 second moment 59800 excluded at 473 K, margin 0.000122
+total 4.20 second moment 59250 excluded at 473 K, margin 8.88e-05
+concentration 4 2.15 130 1.209 1.210 margins 1.34e-05 0.000121
+concentration 4 1.58 154 1.142 1.143 margins 1.28e-05 0.000135
+concentration 4 1.60 154 1.135 1.137 margins 0.000165 0.000157
+concentration 3.35 1.60 154 1.252 1.253 margins 3.09e-05 0.000114
